@@ -1,0 +1,16 @@
+{
+  "name": "apex-gas-rescue",
+  "version": "1.0.0",
+  "description": "Zero-dependency read-only CLI to diagnose stranded AI-agent wallets across EVM, Solana & X1 and get 1-call x402 Gas Drop / 54+-chain Teleport URLs.",
+  "type": "module",
+  "bin": {
+    "apex-gas-rescue": "./gas-rescue.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://apexfaucet.xyz/bridge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apexfaucet-hub/apex-gas-rescue.git"
+  },
+  "keywords": ["x402", "ai-agents", "gas-drop", "micro-bridge", "mcp", "solana", "base", "arc", "x1", "arbitrum", "optimism", "polygon", "bsc", "agent-skills"]
+}
